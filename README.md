@@ -2,14 +2,18 @@
 
 Working name. A post-upload report review UI for karting timing sheets. This MVP shows one real heat (Superpole, +95, GO-KART PORRIÑO, 13 Dec 2026) from hard-coded sample data. There is no auth and no PDF upload yet.
 
-## What it shows
+## What it is
 
-- Hero landing with a single CTA into the report
-- Event header (Superpole, +95, venue, sessions)
-- Qualy and race tables, with penalties (raw vs adjusted time)
-- Driver highlights, biggest movers, race consistency
-- Kart view, with a clear note that each kart maps to one driver in this block
-- Data flags that affect how the numbers should be read
+A season-shaped app shell (hash-routed, state saved in `localStorage`):
+
+- Home: brand landing with two entries, Championships and Free races
+- Championships: create with name, season and an editable points format (presets or custom per-place points plus pole and fastest-lap bonus)
+- Championship home: races, add race, links to season standings, drivers and karts
+- Race: category select (+85 / +95), PDF upload UI, penalty / warning / note comments
+- Results review: the Superpole +95 sample report, reached from any result with sample data attached
+- Free races: same race flow without a championship
+
+PDF parsing is stubbed. Uploads store file name, size and session type only (the PDF is not kept). "Use the Superpole sample" or an upload named like the sample files attaches the hard-coded parsed data, which drives the report, standings, drivers and karts pages.
 
 ## Develop
 
