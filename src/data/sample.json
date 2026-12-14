@@ -1,0 +1,961 @@
+{
+ "meta": {
+  "event": "SGS 13 DICIEMBRE 2026",
+  "date": "2026-12-13",
+  "heat": "D",
+  "category": "+95",
+  "venue": "GO-KART PORRIÑO",
+  "format": "Superpole",
+  "qualy": {
+   "session": "Qualy 1",
+   "duration": "00:13:54",
+   "source": "split +95 q1.pdf"
+  },
+  "race": {
+   "session": "Race 1",
+   "duration": "00:15:01",
+   "declaredLaps": 13,
+   "source": "race 1 grupo +95.pdf"
+  }
+ },
+ "penalties": [
+  {
+   "kart": 14,
+   "driver": "Aitor Regueira Carballido",
+   "seconds": 5,
+   "reason": "no respetar bandera amarilla v2"
+  },
+  {
+   "kart": 14,
+   "driver": "Aitor Regueira Carballido",
+   "seconds": 5,
+   "reason": "golpear ruedas limite circuito última vuelta"
+  },
+  {
+   "kart": 13,
+   "driver": "David Couceiro Sánchez",
+   "seconds": 5,
+   "reason": "no respetar bandera amarilla v2"
+  }
+ ],
+ "drivers": [
+  {
+   "kart": 3,
+   "driver": "David Rodriguez Prieto",
+   "startGrid": 12,
+   "qualy": {
+    "pos": 1,
+    "bestMs": 54562,
+    "laps": 1,
+    "gapRaw": "-",
+    "status": "classified"
+   },
+   "race": {
+    "pos": 1,
+    "gridDelta": 11,
+    "laps": 12,
+    "totalRawMs": 625304,
+    "gapRaw": "-",
+    "penaltyS": 0,
+    "bestMs": 51133,
+    "status": "classified",
+    "rawPos": 1,
+    "cleanAvgMs": 51669.8,
+    "stdevMs": 429.5,
+    "cleanN": 11,
+    "excluded": 0,
+    "lapTimesMs": [
+     56935,
+     52479,
+     52263,
+     51763,
+     51642,
+     51934,
+     51347,
+     51318,
+     51756,
+     51206,
+     51527,
+     51133
+    ]
+   }
+  },
+  {
+   "kart": 17,
+   "driver": "Anxo Martinez Prieto",
+   "startGrid": 8,
+   "qualy": {
+    "pos": 2,
+    "bestMs": 55009,
+    "laps": 1,
+    "gapRaw": "0.447",
+    "status": "classified"
+   },
+   "race": {
+    "pos": 2,
+    "gridDelta": 6,
+    "laps": 12,
+    "totalRawMs": 625512,
+    "gapRaw": "0.208",
+    "penaltyS": 0,
+    "bestMs": 50942,
+    "status": "classified",
+    "rawPos": 2,
+    "cleanAvgMs": 51753.5,
+    "stdevMs": 655.8,
+    "cleanN": 11,
+    "excluded": 0,
+    "lapTimesMs": [
+     56223,
+     52270,
+     51800,
+     52432,
+     51290,
+     53109,
+     51653,
+     51016,
+     51907,
+     50942,
+     51635,
+     51235
+    ]
+   }
+  },
+  {
+   "kart": 18,
+   "driver": "Luis Casique De Aguiar",
+   "startGrid": 16,
+   "qualy": {
+    "pos": 3,
+    "bestMs": 55188,
+    "laps": 1,
+    "gapRaw": "0.626",
+    "status": "classified"
+   },
+   "race": {
+    "pos": 3,
+    "gridDelta": 13,
+    "laps": 12,
+    "totalRawMs": 631059,
+    "gapRaw": "5.755",
+    "penaltyS": 0,
+    "bestMs": 51442,
+    "status": "classified",
+    "rawPos": 3,
+    "cleanAvgMs": 52118.6,
+    "stdevMs": 496.8,
+    "cleanN": 11,
+    "excluded": 0,
+    "lapTimesMs": [
+     56464,
+     52905,
+     52853,
+     52495,
+     52152,
+     52476,
+     51442,
+     51975,
+     51773,
+     51818,
+     51793,
+     51623
+    ]
+   }
+  },
+  {
+   "kart": 7,
+   "driver": "Jose Alfonso Vazquez Mosquera",
+   "startGrid": 5,
+   "qualy": {
+    "pos": 4,
+    "bestMs": 55265,
+    "laps": 1,
+    "gapRaw": "0.703",
+    "status": "classified"
+   },
+   "race": {
+    "pos": 4,
+    "gridDelta": 1,
+    "laps": 12,
+    "totalRawMs": 631676,
+    "gapRaw": "6.372",
+    "penaltyS": 0,
+    "bestMs": 51516,
+    "status": "classified",
+    "rawPos": 4,
+    "cleanAvgMs": 52067.5,
+    "stdevMs": 491.6,
+    "cleanN": 11,
+    "excluded": 0,
+    "lapTimesMs": [
+     57891,
+     53198,
+     52656,
+     52178,
+     52212,
+     52022,
+     51765,
+     51803,
+     51615,
+     51516,
+     51783,
+     51994
+    ]
+   }
+  },
+  {
+   "kart": 6,
+   "driver": "Adrian Jesus Muiño Lema",
+   "startGrid": 2,
+   "qualy": {
+    "pos": 7,
+    "bestMs": 56223,
+    "laps": 1,
+    "gapRaw": "1.661",
+    "status": "classified"
+   },
+   "race": {
+    "pos": 5,
+    "gridDelta": -3,
+    "laps": 12,
+    "totalRawMs": 632597,
+    "gapRaw": "7.293",
+    "penaltyS": 0,
+    "bestMs": 51484,
+    "status": "classified",
+    "rawPos": 5,
+    "cleanAvgMs": 52055.7,
+    "stdevMs": 519.0,
+    "cleanN": 11,
+    "excluded": 0,
+    "lapTimesMs": [
+     57780,
+     53179,
+     52657,
+     52286,
+     52189,
+     51842,
+     51863,
+     51850,
+     51514,
+     51568,
+     52181,
+     51484
+    ]
+   }
+  },
+  {
+   "kart": 1,
+   "driver": "Pablo Alonso Bertomeu",
+   "startGrid": 21,
+   "qualy": {
+    "pos": 10,
+    "bestMs": 56823,
+    "laps": 1,
+    "gapRaw": "2.261",
+    "status": "classified"
+   },
+   "race": {
+    "pos": 6,
+    "gridDelta": 15,
+    "laps": 12,
+    "totalRawMs": 636374,
+    "gapRaw": "11.070",
+    "penaltyS": 0,
+    "bestMs": 51633,
+    "status": "classified",
+    "rawPos": 6,
+    "cleanAvgMs": 52353.1,
+    "stdevMs": 584.0,
+    "cleanN": 11,
+    "excluded": 0,
+    "lapTimesMs": [
+     57871,
+     52775,
+     53577,
+     52500,
+     52365,
+     52718,
+     52367,
+     51717,
+     51859,
+     51633,
+     52609,
+     51764
+    ]
+   }
+  },
+  {
+   "kart": 9,
+   "driver": "Jorge Juan Vázquez Serantes",
+   "startGrid": 13,
+   "qualy": {
+    "pos": 12,
+    "bestMs": 57115,
+    "laps": 1,
+    "gapRaw": "2.553",
+    "status": "classified"
+   },
+   "race": {
+    "pos": 7,
+    "gridDelta": 6,
+    "laps": 12,
+    "totalRawMs": 637187,
+    "gapRaw": "11.883",
+    "penaltyS": 0,
+    "bestMs": 51565,
+    "status": "classified",
+    "rawPos": 7,
+    "cleanAvgMs": 52397.3,
+    "stdevMs": 830.1,
+    "cleanN": 11,
+    "excluded": 0,
+    "lapTimesMs": [
+     57874,
+     54643,
+     52515,
+     51992,
+     52141,
+     51989,
+     52848,
+     52066,
+     51565,
+     51841,
+     52139,
+     52631
+    ]
+   }
+  },
+  {
+   "kart": 20,
+   "driver": "Xoel González Vieitez",
+   "startGrid": 23,
+   "qualy": {
+    "pos": 8,
+    "bestMs": 56456,
+    "laps": 1,
+    "gapRaw": "1.894",
+    "status": "classified"
+   },
+   "race": {
+    "pos": 8,
+    "gridDelta": 15,
+    "laps": 12,
+    "totalRawMs": 639591,
+    "gapRaw": "14.287",
+    "penaltyS": 0,
+    "bestMs": 51777,
+    "status": "classified",
+    "rawPos": 9,
+    "cleanAvgMs": 52606,
+    "stdevMs": 679.9,
+    "cleanN": 11,
+    "excluded": 0,
+    "lapTimesMs": [
+     58822,
+     54272,
+     53406,
+     52510,
+     52187,
+     52574,
+     52344,
+     52319,
+     52215,
+     52628,
+     52434,
+     51777
+    ]
+   }
+  },
+  {
+   "kart": 21,
+   "driver": "Laureano Duran Garcia",
+   "startGrid": 15,
+   "qualy": {
+    "pos": 9,
+    "bestMs": 56792,
+    "laps": 1,
+    "gapRaw": "2.230",
+    "status": "classified"
+   },
+   "race": {
+    "pos": 9,
+    "gridDelta": 6,
+    "laps": 12,
+    "totalRawMs": 640259,
+    "gapRaw": "14.955",
+    "penaltyS": 0,
+    "bestMs": 52165,
+    "status": "classified",
+    "rawPos": 10,
+    "cleanAvgMs": 52652.8,
+    "stdevMs": 785.1,
+    "cleanN": 11,
+    "excluded": 0,
+    "lapTimesMs": [
+     58440,
+     54902,
+     52989,
+     52549,
+     52296,
+     52266,
+     52244,
+     52690,
+     52515,
+     52165,
+     52327,
+     52238
+    ]
+   }
+  },
+  {
+   "kart": 2,
+   "driver": "Álvaro Vázquez Alonso",
+   "startGrid": 6,
+   "qualy": {
+    "pos": 11,
+    "bestMs": 56991,
+    "laps": 1,
+    "gapRaw": "2.429",
+    "status": "classified"
+   },
+   "race": {
+    "pos": 10,
+    "gridDelta": -4,
+    "laps": 12,
+    "totalRawMs": 644660,
+    "gapRaw": "19.356",
+    "penaltyS": 0,
+    "bestMs": 52017,
+    "status": "classified",
+    "rawPos": 11,
+    "cleanAvgMs": 53005.6,
+    "stdevMs": 977.9,
+    "cleanN": 11,
+    "excluded": 0,
+    "lapTimesMs": [
+     58862,
+     55413,
+     53458,
+     52743,
+     52649,
+     52017,
+     53248,
+     52344,
+     52409,
+     52523,
+     52331,
+     53927
+    ]
+   }
+  },
+  {
+   "kart": 12,
+   "driver": "Marcos Arosa Lorenzo",
+   "startGrid": 18,
+   "qualy": {
+    "pos": 15,
+    "bestMs": 57496,
+    "laps": 1,
+    "gapRaw": "2.934",
+    "status": "classified"
+   },
+   "race": {
+    "pos": 11,
+    "gridDelta": 7,
+    "laps": 12,
+    "totalRawMs": 646232,
+    "gapRaw": "20.928",
+    "penaltyS": 0,
+    "bestMs": 51859,
+    "status": "classified",
+    "rawPos": 12,
+    "cleanAvgMs": 52699.5,
+    "stdevMs": 881.1,
+    "cleanN": 10,
+    "excluded": 1,
+    "lapTimesMs": [
+     58457,
+     56868,
+     54632,
+     53196,
+     53365,
+     52260,
+     51924,
+     53093,
+     52552,
+     51884,
+     52230,
+     51859
+    ]
+   }
+  },
+  {
+   "kart": 14,
+   "driver": "Aitor Regueira Carballido",
+   "startGrid": 4,
+   "qualy": {
+    "pos": 6,
+    "bestMs": 55798,
+    "laps": 1,
+    "gapRaw": "1.236",
+    "status": "classified"
+   },
+   "race": {
+    "pos": 12,
+    "gridDelta": -8,
+    "laps": 12,
+    "totalRawMs": 638811,
+    "gapRaw": "13.507",
+    "penaltyS": 10,
+    "bestMs": 51436,
+    "status": "classified",
+    "rawPos": 8,
+    "cleanAvgMs": 52019.4,
+    "stdevMs": 512.5,
+    "cleanN": 10,
+    "excluded": 1,
+    "lapTimesMs": [
+     60626,
+     56303,
+     52932,
+     52602,
+     52377,
+     51571,
+     51826,
+     51450,
+     51742,
+     51956,
+     51436,
+     52302
+    ]
+   }
+  },
+  {
+   "kart": 15,
+   "driver": "Antonio Guisado Formoso",
+   "startGrid": 7,
+   "qualy": {
+    "pos": 17,
+    "bestMs": 58462,
+    "laps": 1,
+    "gapRaw": "3.900",
+    "status": "classified"
+   },
+   "race": {
+    "pos": 13,
+    "gridDelta": -6,
+    "laps": 12,
+    "totalRawMs": 648898,
+    "gapRaw": "23.594",
+    "penaltyS": 0,
+    "bestMs": 52497,
+    "status": "classified",
+    "rawPos": 13,
+    "cleanAvgMs": 53292.5,
+    "stdevMs": 1033.2,
+    "cleanN": 11,
+    "excluded": 0,
+    "lapTimesMs": [
+     58441,
+     55935,
+     54008,
+     53727,
+     52542,
+     52775,
+     52533,
+     52888,
+     53777,
+     52497,
+     52743,
+     52793
+    ]
+   }
+  },
+  {
+   "kart": 8,
+   "driver": "Miguel Alvarez Pedrido",
+   "startGrid": 19,
+   "qualy": {
+    "pos": 13,
+    "bestMs": 57230,
+    "laps": 1,
+    "gapRaw": "2.668",
+    "status": "classified"
+   },
+   "race": {
+    "pos": 14,
+    "gridDelta": 5,
+    "laps": 12,
+    "totalRawMs": 649222,
+    "gapRaw": "23.918",
+    "penaltyS": 0,
+    "bestMs": 52295,
+    "status": "classified",
+    "rawPos": 14,
+    "cleanAvgMs": 53144,
+    "stdevMs": 760.4,
+    "cleanN": 10,
+    "excluded": 1,
+    "lapTimesMs": [
+     57330,
+     56648,
+     53200,
+     54035,
+     53027,
+     52905,
+     53249,
+     52891,
+     54783,
+     52311,
+     52744,
+     52295
+    ]
+   }
+  },
+  {
+   "kart": 11,
+   "driver": "Adrián Gesteira Iglesias",
+   "startGrid": 1,
+   "qualy": {
+    "pos": 18,
+    "bestMs": 58545,
+    "laps": 1,
+    "gapRaw": "3.983",
+    "status": "classified"
+   },
+   "race": {
+    "pos": 15,
+    "gridDelta": -14,
+    "laps": 12,
+    "totalRawMs": 653496,
+    "gapRaw": "28.192",
+    "penaltyS": 0,
+    "bestMs": 52605,
+    "status": "classified",
+    "rawPos": 15,
+    "cleanAvgMs": 53682.3,
+    "stdevMs": 1000.1,
+    "cleanN": 11,
+    "excluded": 0,
+    "lapTimesMs": [
+     58331,
+     55836,
+     54729,
+     53308,
+     53159,
+     53242,
+     52979,
+     53534,
+     52923,
+     52605,
+     54825,
+     53365
+    ]
+   }
+  },
+  {
+   "kart": 16,
+   "driver": "Cristian Montesinos Fernandez",
+   "startGrid": 10,
+   "qualy": {
+    "pos": 14,
+    "bestMs": 57296,
+    "laps": 1,
+    "gapRaw": "2.734",
+    "status": "classified"
+   },
+   "race": {
+    "pos": 16,
+    "gridDelta": -6,
+    "laps": 12,
+    "totalRawMs": 656982,
+    "gapRaw": "31.678",
+    "penaltyS": 0,
+    "bestMs": 52827,
+    "status": "classified",
+    "rawPos": 16,
+    "cleanAvgMs": 54093.2,
+    "stdevMs": 1301.5,
+    "cleanN": 11,
+    "excluded": 0,
+    "lapTimesMs": [
+     58043,
+     56505,
+     56475,
+     53991,
+     53967,
+     53413,
+     52872,
+     53373,
+     52827,
+     54112,
+     53002,
+     54488
+    ]
+   }
+  },
+  {
+   "kart": 19,
+   "driver": "Severino Castiñeira Pereira",
+   "startGrid": 22,
+   "qualy": {
+    "pos": 16,
+    "bestMs": 57769,
+    "laps": 1,
+    "gapRaw": "3.207",
+    "status": "classified"
+   },
+   "race": {
+    "pos": 17,
+    "gridDelta": 5,
+    "laps": 12,
+    "totalRawMs": 662989,
+    "gapRaw": "37.685",
+    "penaltyS": 0,
+    "bestMs": 53694,
+    "status": "classified",
+    "rawPos": 17,
+    "cleanAvgMs": 54516.8,
+    "stdevMs": 852.6,
+    "cleanN": 11,
+    "excluded": 0,
+    "lapTimesMs": [
+     59167,
+     56550,
+     55493,
+     53885,
+     54069,
+     54140,
+     54154,
+     53694,
+     54187,
+     54221,
+     54197,
+     55095
+    ]
+   }
+  },
+  {
+   "kart": 5,
+   "driver": "Aitor Ferreira Moraes",
+   "startGrid": 3,
+   "qualy": {
+    "pos": 19,
+    "bestMs": 59005,
+    "laps": 1,
+    "gapRaw": "4.443",
+    "status": "classified"
+   },
+   "race": {
+    "pos": 18,
+    "gridDelta": -15,
+    "laps": 12,
+    "totalRawMs": 676085,
+    "gapRaw": "50.781",
+    "penaltyS": 0,
+    "bestMs": 54844,
+    "status": "classified",
+    "rawPos": 18,
+    "cleanAvgMs": 55565.5,
+    "stdevMs": 783.1,
+    "cleanN": 11,
+    "excluded": 0,
+    "lapTimesMs": [
+     59670,
+     57529,
+     55935,
+     54844,
+     55536,
+     54866,
+     55086,
+     55216,
+     55361,
+     55167,
+     55379,
+     56302
+    ]
+   }
+  },
+  {
+   "kart": 4,
+   "driver": "Luis Romero Perez",
+   "startGrid": 17,
+   "qualy": {
+    "pos": 20,
+    "bestMs": 60597,
+    "laps": 2,
+    "gapRaw": "6.035",
+    "status": "classified"
+   },
+   "race": {
+    "pos": 19,
+    "gridDelta": -2,
+    "laps": 12,
+    "totalRawMs": 677574,
+    "gapRaw": "52.270",
+    "penaltyS": 0,
+    "bestMs": 54740,
+    "status": "classified",
+    "rawPos": 19,
+    "cleanAvgMs": 55326.1,
+    "stdevMs": 639.3,
+    "cleanN": 10,
+    "excluded": 1,
+    "lapTimesMs": [
+     60214,
+     56860,
+     55740,
+     55446,
+     55456,
+     54818,
+     55435,
+     54813,
+     54740,
+     55006,
+     54947,
+     60175
+    ]
+   }
+  },
+  {
+   "kart": 22,
+   "driver": "Celestino Gavilanes Blanco",
+   "startGrid": 9,
+   "qualy": {
+    "pos": 21,
+    "bestMs": 60943,
+    "laps": 1,
+    "gapRaw": "6.381",
+    "status": "classified"
+   },
+   "race": {
+    "pos": 20,
+    "gridDelta": -11,
+    "laps": 11,
+    "totalRawMs": 621420,
+    "gapRaw": "1 laps",
+    "penaltyS": 0,
+    "bestMs": 54487,
+    "status": "classified",
+    "rawPos": 20,
+    "cleanAvgMs": 55451,
+    "stdevMs": 551.4,
+    "cleanN": 10,
+    "excluded": 0,
+    "lapTimesMs": [
+     61294,
+     55953,
+     55937,
+     55100,
+     55340,
+     54839,
+     55713,
+     55477,
+     54487,
+     56306,
+     55358
+    ]
+   }
+  },
+  {
+   "kart": 13,
+   "driver": "David Couceiro Sánchez",
+   "startGrid": 11,
+   "qualy": {
+    "pos": 22,
+    "bestMs": 63992,
+    "laps": 1,
+    "gapRaw": "9.430",
+    "status": "classified"
+   },
+   "race": {
+    "pos": 21,
+    "gridDelta": -10,
+    "laps": 11,
+    "totalRawMs": 621833,
+    "gapRaw": "1 laps",
+    "penaltyS": 5,
+    "bestMs": 54233,
+    "status": "classified",
+    "rawPos": 21,
+    "cleanAvgMs": 54588.4,
+    "stdevMs": 291.4,
+    "cleanN": 8,
+    "excluded": 2,
+    "lapTimesMs": [
+     58433,
+     62066,
+     55097,
+     54665,
+     59652,
+     54710,
+     54405,
+     54768,
+     54591,
+     54233,
+     54238
+    ]
+   }
+  },
+  {
+   "kart": 10,
+   "driver": "Juan Ramón Señoráns Rivas",
+   "startGrid": 14,
+   "qualy": {
+    "pos": 5,
+    "bestMs": 55657,
+    "laps": 1,
+    "gapRaw": "1.095",
+    "status": "classified"
+   },
+   "race": {
+    "pos": 22,
+    "gridDelta": -8,
+    "laps": 2,
+    "totalRawMs": 861869,
+    "gapRaw": "10 laps",
+    "penaltyS": 0,
+    "bestMs": 297182,
+    "status": "classified",
+    "rawPos": 22,
+    "cleanAvgMs": null,
+    "stdevMs": null,
+    "cleanN": 0,
+    "excluded": null,
+    "lapTimesMs": [
+     297182,
+     563085
+    ]
+   }
+  },
+  {
+   "kart": 24,
+   "driver": "Moncho Fernández Romero",
+   "startGrid": 20,
+   "qualy": {
+    "pos": 23,
+    "bestMs": null,
+    "laps": 0,
+    "gapRaw": "-",
+    "status": "dns"
+   },
+   "race": {
+    "pos": 23,
+    "gridDelta": -3,
+    "laps": 0,
+    "totalRawMs": null,
+    "gapRaw": "-",
+    "penaltyS": 0,
+    "bestMs": null,
+    "status": "dns",
+    "rawPos": 23,
+    "cleanAvgMs": null,
+    "stdevMs": null,
+    "cleanN": 0,
+    "excluded": null,
+    "lapTimesMs": []
+   }
+  }
+ ]
+}
