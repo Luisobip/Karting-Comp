@@ -1,51 +1,37 @@
-import { DataFlags } from './components/DataFlags'
-import { EventHeader } from './components/EventHeader'
-import { Hero } from './components/Hero'
-import { Highlights } from './components/Highlights'
-import { KartView } from './components/KartView'
-import { QualyTable } from './components/QualyTable'
-import { RaceTable } from './components/RaceTable'
-
-const NAV = [
-  ['event', 'Event'],
-  ['qualy', 'Qualy'],
-  ['race', 'Race'],
-  ['drivers', 'Drivers'],
-  ['karts', 'Karts'],
-  ['flags', 'Flags'],
-]
+import { Landing } from './components/Landing'
+import { matchPath, useLocation, useScrollTopOnRoute } from './lib/router'
+import { ChampionshipHome } from './pages/ChampionshipHome'
+import { Championships } from './pages/Championships'
+import { FreeRaces } from './pages/FreeRaces'
+import { NewChampionship } from './pages/NewChampionship'
+import { NotFound } from './pages/NotFound'
+import { RacePage } from './pages/RacePage'
+import { ReportPage } from './pages/ReportPage'
+import { Drivers, Karts, Standings } from './pages/Season'
 
 export default function App() {
+  const location = useLocation()
+  const { path } = location
+  useScrollTopOnRoute(path)
+
+  let m: Record<string, string> | null
+  let view
+  if (path === '/') view = <Landing />
+  else if (path === '/championships') view = <Championships />
+  else if (path === '/championships/new') view = <NewChampionship />
+  else if (path === '/free') view = <FreeRaces />
+  else if (path === '/report/sample') view = <ReportPage location={location} />
+  else if ((m = matchPath('/c/:id', path))) view = <ChampionshipHome id={m.id} />
+  else if ((m = matchPath('/c/:id/standings', path))) view = <Standings id={m.id} />
+  else if ((m = matchPath('/c/:id/drivers', path))) view = <Drivers id={m.id} />
+  else if ((m = matchPath('/c/:id/karts', path))) view = <Karts id={m.id} />
+  else if ((m = matchPath('/c/:id/r/:raceId', path))) view = <RacePage championshipId={m.id} raceId={m.raceId} />
+  else if ((m = matchPath('/f/:raceId', path))) view = <RacePage championshipId={null} raceId={m.raceId} />
+  else view = <NotFound />
+
   return (
-    <>
-      <Hero />
-      <div className="report" id="report">
-        <nav className="report-nav" aria-label="Report sections">
-          <a className="report-nav__brand" href="#top">
-            Karting Companion
-          </a>
-          <ul>
-            {NAV.map(([id, label]) => (
-              <li key={id}>
-                <a href={`#${id}`}>{label}</a>
-              </li>
-            ))}
-          </ul>
-        </nav>
-        <main className="report__main">
-          <p className="report__banner">Sample report. Data is hard-coded from one real heat; upload is not built yet.</p>
-          <EventHeader />
-          <QualyTable />
-          <RaceTable />
-          <Highlights />
-          <KartView />
-          <DataFlags />
-        </main>
-        <footer className="footer">
-          <span>Karting Companion</span>
-          <span>Prototype, working name</span>
-        </footer>
-      </div>
-    </>
+    <div className="route" key={path}>
+      {view}
+    </div>
   )
 }
